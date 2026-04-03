@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Monolith Presentation</title>
+    <script type="module" crossorigin src="/assets/index-CB2k--hs.js"></script>
+    <link rel="stylesheet" crossorigin href="/assets/index-CX_uOn1Y.css">
+  </head>
+  <body>
+    <!-- 3D UI Overlay -->
+    <div id="three-ui" class="hidden">
+      <div id="crosshair">+</div>
+      <div id="instructions">
+        Cliquez pour explorer | ZQSD pour bouger | Visez un Monolithe et cliquez pour y aller
+      </div>
+    </div>
+    <div id="canvas-container"></div>
+    
+    <div class="reveal">
+      <div class="slides">
+        <!-- Slide 0: Sommaire interactif -->
+        <section data-state="nav-3d" class="title-slide">
+          <h1 class="r-fit-text">Le Monolithe</h1>
+          <h3>Sommaire Interactif</h3>
+          <button id="start-exploration" class="btn-primary">Démarrer l'exploration 3D</button>
+        </section>
+        
+        <!-- Slide 1 -->
+        <section id="partie-1">
+          <h2>Partie 1<br/><span style="color:var(--r-link-color);">L'Origine</span></h2>
+          <p>Le monolithe est découvert sous le sol lunaire...</p>
+        </section>
+
+        <!-- Slide 2 -->
+        <section id="partie-2">
+          <h2>Partie 2<br/><span style="color:var(--r-link-color);">L'Évolution</span></h2>
+          <p>Le signal radio frappe Jupiter...</p>
+        </section>
+
+        <!-- Slide 3 -->
+        <section id="partie-3">
+          <h2>Partie 3<br/><span style="color:var(--r-link-color);">La Transcendance</span></h2>
+          <p>Au-delà de l'infini...</p>
+        </section>
+      </div>
+    </div>
+  </body>
+</html>

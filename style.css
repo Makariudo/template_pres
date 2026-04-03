@@ -1,0 +1,129 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;800;900&family=Space+Grotesk:wght@300;400;500;700&display=swap');
+
+:root {
+  --r-main-font: 'Space Grotesk', sans-serif;
+  --r-heading-font: 'Inter', sans-serif;
+  --r-heading-text-transform: none;
+  --r-background-color: #131313;
+  --r-selection-color: #ffffff;
+  --r-selection-background-color: rgba(255, 86, 45, 0.4); /* #ff562d */
+  --r-link-color: #ff562d;
+  --r-link-color-hover: #ffdad2;
+}
+
+.reveal .slides section {
+  text-align: left;
+}
+
+.reveal .title-slide {
+  text-align: center;
+}
+
+.reveal h1, .reveal h2, .reveal h3, .reveal h4 {
+  font-weight: 800;
+  letter-spacing: -0.02em;
+  color: #ffffff;
+  width: fit-content;
+}
+
+.reveal .title-slide h1 {
+  margin-left: auto;
+  margin-right: auto;
+}
+.reveal .title-slide h3 {
+  margin-left: auto;
+  margin-right: auto;
+  color: #ffdad2;
+  font-family: 'Space Grotesk', sans-serif;
+  font-weight: 400;
+  font-size: 1.5rem;
+}
+
+.reveal ul, .reveal ol, .reveal p {
+  color: #e2e8f0;
+}
+
+/* Monolithic slabs for code blocks */
+.reveal pre code {
+  border-radius: 0px; /* Sharp edges */
+  background: #1f1f1f; /* surface_container */
+  box-shadow: 0 4px 60px rgba(255, 255, 255, 0.04); /* Light leak shadow */
+  font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", "Courier New", monospace;
+}
+
+/* Links */
+.reveal a {
+  color: var(--r-link-color);
+  transition: color 0.15s ease-in-out;
+}
+
+.reveal a:hover {
+  color: var(--r-link-color-hover);
+  text-shadow: none;
+}
+
+/* --- 3D Scene UI --- */
+#canvas-container {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100vw;
+  height: 100vh;
+  z-index: 10;
+  display: none; 
+  background: var(--r-background-color);
+}
+
+#three-ui {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100vw;
+  height: 100vh;
+  z-index: 11;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  pointer-events: none;
+}
+#three-ui.hidden {
+  display: none !important;
+}
+
+#crosshair {
+  font-size: 24px;
+  color: #fff;
+  opacity: 0.5;
+}
+
+#instructions {
+  position: absolute;
+  bottom: 40px;
+  color: #fff;
+  font-family: var(--r-main-font);
+  font-size: 14px;
+  opacity: 0.7;
+}
+
+.btn-primary {
+  background: #ffffff;
+  color: #1a1c1c;
+  border: none;
+  padding: 16px 32px;
+  font-family: var(--r-heading-font);
+  font-weight: 600;
+  font-size: 1.2rem;
+  cursor: auto;
+  margin-top: 40px;
+  position: relative;
+  z-index: 5;
+  transition: box-shadow 0.2s ease, transform 0.2s ease;
+}
+
+.btn-primary:active {
+  transform: scale(0.98);
+}
+.btn-primary:hover {
+  box-shadow: 0 0 20px rgba(255, 255, 255, 0.4);
+}

@@ -1,0 +1,38 @@
+- application [ref=e2]:
+  - generic:
+    - generic [ref=e3]:
+      - heading "Titre de la Présentation" [level=1] [ref=e4]
+      - heading "Sous-titre ou Nom de l'intervenant" [level=3] [ref=e5]
+      - paragraph [ref=e6]:
+        - generic [ref=e7]:
+          - text: Créé avec
+          - link "Reveal.js" [ref=e8] [cursor=pointer]:
+            - /url: https://revealjs.com
+    - generic:
+      - heading [level=2]: Fonctionnalités
+      - list
+    - generic:
+      - heading [level=2]: Support Markdown
+      - paragraph: Écrivez vos slides en utilisant directement du Markdown pur.
+      - generic:
+        - code:
+          - table:
+            - rowgroup:
+              - row:
+                - cell:
+                  - generic: "1"
+                - cell: "function hello() {"
+              - row:
+                - cell:
+                  - generic: "2"
+                - cell: console.log("Mode conférence activé !");
+              - row:
+                - cell:
+                  - generic: "3"
+                - cell: "}"
+  - link "1" [ref=e13] [cursor=pointer]:
+    - /url: "#/"
+  - complementary:
+    - button "next slide" [ref=e14] [cursor=pointer]
+  - text: Speaker notes
+  - generic [ref=e17]: Titre de la Présentation Sous-titre ou Nom de l'intervenant Créé avec Reveal.js

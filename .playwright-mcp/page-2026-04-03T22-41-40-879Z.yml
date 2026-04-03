@@ -1,0 +1,18 @@
+- application [ref=e2]:
+  - generic:
+    - generic [ref=e3]:
+      - heading "Le Monolithe" [level=1] [ref=e4]
+      - heading "Sommaire Interactif" [level=3] [ref=e5]
+      - button "Démarrer l'exploration 3D" [ref=e6]
+    - generic:
+      - heading [level=2]: Partie 1 L'Origine
+      - paragraph: Le monolithe est découvert sous le sol lunaire...
+    - generic:
+      - heading [level=2]: Partie 2 L'Évolution
+      - paragraph: Le signal radio frappe Jupiter...
+  - link "1" [ref=e11] [cursor=pointer]:
+    - /url: "#/"
+  - complementary:
+    - button "next slide" [ref=e12] [cursor=pointer]
+  - text: Speaker notes
+  - generic [ref=e15]: Le Monolithe Sommaire Interactif Démarrer l'exploration 3D
